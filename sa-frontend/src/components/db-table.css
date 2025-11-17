@@ -1,0 +1,73 @@
+.db-datetime {
+	white-space: nowrap;
+}
+
+.db-time {
+	color: #888;
+}
+
+.db-datetime-column-heading {
+	width: 1%;
+	white-space: nowrap;
+}
+
+.db-bulkbar {
+	position: absolute;
+	bottom: 32px;
+	left: 50%;
+	z-index: 101;
+	gap: 10px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width: 420px;
+	max-width: 100%;
+	margin-bottom: 10px;
+	padding: 10px 20px;
+	border-radius: 40px;
+	background: #fff;
+	border: 1px solid #d7d7d7;
+	box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.6);
+	transform: translate(-50%);
+}
+
+.db-table .ant-table-wrapper {
+	height: 100%;
+}
+
+.db-table .ant-spin-nested-loading {
+	height: 100%;
+}
+
+.db-table .ant-table-container {
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+}
+
+.db-table .ant-table-header {
+	flex: 0 0 auto;
+}
+
+.db-table .ant-spin-container {
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+}
+
+.db-table .ant-table {
+	flex: 1 1 0%;
+	overflow: hidden;
+}
+
+.db-table .ant-pagination {
+	flex: 0 0 auto;
+}
+
+.db-table .ant-table-selection-column {
+	padding-inline: 16px !important;
+}
+
+.db-popover.ant-popover .ant-popover-title {
+	min-width: 0;
+}

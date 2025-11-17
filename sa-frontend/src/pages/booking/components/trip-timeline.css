@@ -1,0 +1,7 @@
+.trip-timeline.ant-timeline .ant-timeline-item {
+	padding-bottom: 12px;
+}
+
+.trip-timeline.ant-timeline .ant-timeline-item.ant-timeline-item-last {
+	padding-bottom: 0;
+}

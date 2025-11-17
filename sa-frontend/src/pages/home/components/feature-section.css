@@ -1,0 +1,57 @@
+.features {
+	margin-block: 48px;
+}
+
+.features-grid {
+	display: grid;
+	gap: 24px;
+	grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+}
+
+/* การ์ด */
+.feature-card {
+	display: flex;
+	gap: 16px;
+	align-items: flex-start;
+	padding: 24px;
+	background: #fff;
+	border: 1px solid #eef0f4;
+	border-radius: 16px;
+	box-shadow: 0 2px 8px rgba(16, 24, 40, 0.04);
+	transition:
+		transform 160ms ease,
+		box-shadow 160ms ease;
+}
+
+.feature-card:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 8px 24px rgba(16, 24, 40, 0.08);
+}
+
+/* กล่องไอคอน */
+.feature-icon {
+	width: 48px;
+	height: 48px;
+	border-radius: 12px;
+	background: #f3f6ff; /* โทนอ่อน */
+	color: #4f46e5; /* โทนหลัก */
+	display: grid;
+	place-items: center;
+	flex: none;
+}
+.feature-icon svg {
+	width: 24px;
+	height: 24px;
+}
+
+/* เนื้อหา */
+.feature-body h3 {
+	font-size: 1.1rem;
+	margin: 0 0 6px;
+	color: #0f172a;
+}
+.feature-body p {
+	margin: 0;
+	color: #64748b;
+	line-height: 1.6;
+}
